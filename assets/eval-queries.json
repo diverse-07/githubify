@@ -1,0 +1,16 @@
+{
+  "skill": "githubify",
+  "description": "Trigger evaluation suite: positive queries should activate githubify; negative controls must NOT.",
+  "should_trigger": [
+    "Use githubify to find an existing computer vision object detection model on GitHub.",
+    "/githubify oauth2 pkce client in typescript",
+    "Before we write a PDF parser from scratch, check GitHub for a preexisting open-source one.",
+    "Can you githubify a real-time speech-to-text pipeline in Python?"
+  ],
+  "should_not_trigger": [
+    "Write a Python function to sort a list of dictionaries by date.",
+    "Fix the TypeError in src/auth/login.ts.",
+    "Build a React counter component with Tailwind CSS.",
+    "Explain how transformer self-attention works."
+  ]
+}
