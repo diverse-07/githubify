@@ -1,16 +1,18 @@
 {
   "skill": "githubify",
-  "description": "Trigger evaluation suite: positive queries should activate githubify; negative controls must NOT.",
+  "description": "Trigger evaluation suite: positive queries should activate githubify; ambiguous/general coding queries must NOT auto-trigger it.",
   "should_trigger": [
     "Use githubify to find an existing computer vision object detection model on GitHub.",
     "/githubify oauth2 pkce client in typescript",
-    "Before we write a PDF parser from scratch, check GitHub for a preexisting open-source one.",
-    "Can you githubify a real-time speech-to-text pipeline in Python?"
+    "Before we write a PDF table extractor from scratch, use githubify to check GitHub for a preexisting open-source one.",
+    "Run githubify to find an upgrade or replacement for our vendored CSV parser."
   ],
   "should_not_trigger": [
     "Write a Python function to sort a list of dictionaries by date.",
     "Fix the TypeError in src/auth/login.ts.",
     "Build a React counter component with Tailwind CSS.",
-    "Explain how transformer self-attention works."
+    "Install pandas and check why my pytest suite is failing.",
+    "Is there a standard library module in Python for parsing JSON?",
+    "Review my GitHub Actions workflow in .github/workflows/ci.yml."
   ]
 }
