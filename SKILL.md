@@ -65,15 +65,18 @@ Apply [evaluation-rubric.md](./references/evaluation-rubric.md) and [security-an
 
 ---
 
-## Step 3: Present Shortlist (Confirmation Gate)
+## Step 3: Present What Exists & Best Recommendation
 
-Present the **top 2–3 vetted candidates** (or fewer):
+Lead with a clear **Best Recommended** pick, then show **what already exists** and **what you can use** (top 2–3 options):
 
-| Repo | Stars / Last Push | License | Health & Security | Recommended Mode |
-|------|-------------------|---------|-------------------|------------------|
-| `owner/repo` | ... | ... | ... | Install / Vendor / Fork / Reference |
+**Best Recommended:** `owner/best-repo` — 1-line reason why it fits your project best and how to adopt it.
 
-**HARD STOP:** Do NOT install, clone, or copy any repository until the user selects an option.
+| Repo | Stars / Active | License | What It Gives You | Best Use Mode |
+|------|----------------|---------|-------------------|---------------|
+| `owner/best-repo` **(Recommended)** | ... | ... | ... | Install / Vendor / Fork / Reference |
+| `owner/alt-repo` | ... | ... | ... | ... |
+
+**HARD STOP:** Do NOT install, clone, or copy any repository until the user picks an option.
 
 **Anti-Hallucination Rule:** Every repository name, URL, star count, push date, license, and Scorecard value MUST come directly from observed tool output in this session.
 
